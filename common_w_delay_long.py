@@ -158,10 +158,10 @@ def get_params(
         # Use zero copy for recording
         "use_zero_copy": False,
         # Simulation duration
-        "duration_ms": 180.0 * 60.0 * 1000.0,  # default 60.0 * 60.0 * 1000.0
+        "duration_ms": 180.0 * 60.0 * 1000.0,  
         # How much of start and end of simulation to record
         # **NOTE** we want to see at least one rewarded stimuli in each recording window
-        "record_time_ms": 60.0 * 60.0 * 1000.0,   # default 2 * 10 * 60.0 * 1000.0
+        "record_time_ms": 60.0 * 60.0 * 1000.0,   
         "learning_time_ms": 60.0 * 60.0 * 1000.0,
 
 
@@ -182,8 +182,8 @@ def get_params(
         "stimuli_set_size": 50,
         "stimuli_current": 40.0,
         # Regime
-        "min_inter_stimuli_interval_ms": 300.0, #default 100.0 11/28 수정
-        "max_inter_stimuli_interval_ms": 400.0, #default 300.0 11/28 수정
+        "min_inter_stimuli_interval_ms": 100.0, 
+        "max_inter_stimuli_interval_ms": 300.0,
         # Reward
         "max_reward_delay_ms": 1000.0,
         "seed": 1234,
